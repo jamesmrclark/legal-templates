@@ -4,6 +4,14 @@ Attorney-drafted legal templates for startups and technology companies. Created 
 
 These templates are provided in LLM-optimized markdown and original .docx formats. Highlighted text (marked with `<mark>` tags in the markdown files) indicates fields that should be customized for your use.
 
+## Website
+
+[`site/`](site/) is a Next.js app that turns this repo into a hosted tool:
+browse the catalog, preview any template in the browser, and unlock the full
+text plus a Word download after a quick email signup (a "leadwall" for lead
+generation), deployable to Vercel for free. See [`site/README.md`](site/README.md)
+for local development and deployment instructions.
+
 ## Templates
 
 | Template | Description |
@@ -25,6 +33,7 @@ These templates are provided in LLM-optimized markdown and original .docx format
 
 ```
 legal-templates/
+  site/                       # Next.js website (see site/README.md)
   templates/                  # One directory per template
     advisor-agreement/
     business-associate-agreement/

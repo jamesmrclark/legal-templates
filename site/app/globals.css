@@ -1,0 +1,129 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto,
+    Helvetica, Arial, sans-serif;
+
+  --color-ink: #14161f;
+  --color-ink-muted: #5b606d;
+  --color-ink-faint: #8b909c;
+
+  --color-paper: #faf9f6;
+  --color-surface: #ffffff;
+  --color-border: #e6e3da;
+  --color-border-strong: #d3cfc2;
+
+  --color-primary-50: #eef2ff;
+  --color-primary-100: #e0e6ff;
+  --color-primary-500: #2f4bd6;
+  --color-primary-600: #2440c0;
+  --color-primary-700: #1c339a;
+
+  --color-accent-50: #ecfdf5;
+  --color-accent-500: #0f9d6e;
+  --color-accent-600: #0c8259;
+
+  --color-danger-500: #dc2626;
+
+  --shadow-card: 0 1px 2px rgba(20, 22, 31, 0.04), 0 4px 16px rgba(20, 22, 31, 0.06);
+  --shadow-card-hover: 0 4px 10px rgba(20, 22, 31, 0.06), 0 10px 28px rgba(20, 22, 31, 0.10);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+}
+
+::selection {
+  background: var(--color-primary-100);
+  color: var(--color-primary-700);
+}
+
+.prose-template h1,
+.prose-template h2,
+.prose-template h3 {
+  font-weight: 600;
+  color: var(--color-ink);
+  margin-top: 1.75em;
+  margin-bottom: 0.6em;
+  line-height: 1.3;
+}
+
+.prose-template h1 {
+  font-size: 1.375rem;
+}
+
+.prose-template h2 {
+  font-size: 1.15rem;
+}
+
+.prose-template h3 {
+  font-size: 1rem;
+}
+
+.prose-template p {
+  margin-top: 0.9em;
+  margin-bottom: 0.9em;
+  line-height: 1.75;
+  color: var(--color-ink);
+}
+
+.prose-template ol,
+.prose-template ul {
+  margin-top: 0.9em;
+  margin-bottom: 0.9em;
+  padding-left: 1.4em;
+  line-height: 1.75;
+}
+
+.prose-template li {
+  margin-top: 0.35em;
+}
+
+.prose-template li > ol,
+.prose-template li > ul {
+  margin-top: 0.35em;
+  margin-bottom: 0.35em;
+}
+
+.prose-template mark {
+  background: var(--color-primary-50);
+  color: var(--color-primary-700);
+  border-radius: 3px;
+  padding: 0 0.2em;
+  font-weight: 500;
+}
+
+.prose-template strong {
+  font-weight: 600;
+}
+
+.prose-template table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.25em 0;
+  font-size: 0.9rem;
+}
+
+.prose-template th,
+.prose-template td {
+  border: 1px solid var(--color-border-strong);
+  padding: 0.5em 0.75em;
+  text-align: left;
+  vertical-align: top;
+}
+
+.prose-template th {
+  background: var(--color-paper);
+  font-weight: 600;
+}
+
+.prose-template hr {
+  border: none;
+  border-top: 1px solid var(--color-border);
+  margin: 1.75em 0;
+}
